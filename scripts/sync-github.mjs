@@ -26,8 +26,7 @@ const CUSTOM_MSG = msgIdx >= 0 ? args[msgIdx + 1] : null;
 const PROTECTED_FILES = [
   'PHOENIX_APEX_v20.30.2.html',
   'PHOENIX_APEX_v20.31.0.html',
-  'README_PHOENIX_APEX.txt',
-  'index.html'
+  'README_PHOENIX_APEX.txt'
 ];
 
 const SECRET_PATTERNS = [
@@ -144,17 +143,13 @@ function validateHtmlFiles(files) {
   return { summary, detectedVersion };
 }
 
-const LIVE_WEBSITE_URL = 'https://game-1c5m.netlify.app';
-
 function parseRemoteUrls(remoteUrl) {
-  if (!remoteUrl) return { repoUrl: null, pagesUrl: LIVE_WEBSITE_URL };
-  // Handle https://github.com/user/repo(.git) or git@github.com:user/repo(.git)
+  if (!remoteUrl) return { repoUrl: null, pagesUrl: null };
   const m = remoteUrl.match(/github\.com[:/]([^/]+)\/([^/.]+)(?:\.git)?$/i);
-  if (!m) return { repoUrl: remoteUrl, pagesUrl: LIVE_WEBSITE_URL };
-  const owner = m[1], repo = m[2];
+  if (!m) return { repoUrl: remoteUrl, pagesUrl: null };
   return {
-    repoUrl: `https://github.com/${owner}/${repo}`,
-    pagesUrl: LIVE_WEBSITE_URL
+    repoUrl: `https://github.com/${m[1]}/${m[2]}`,
+    pagesUrl: null
   };
 }
 
@@ -235,8 +230,7 @@ function main() {
     commitMessage: commitMsg,
     changedFiles,
     githubStatus,
-    repositoryUrl: repoUrl || 'Chưa kết nối remote origin',
-    websiteUrl: pagesUrl || 'Chưa kích hoạt (sẽ có sau khi kết nối GitHub + bật Pages)'
+    repositoryUrl: repoUrl || 'Chưa kết nối remote origin'
   }, null, 2));
 }
 
