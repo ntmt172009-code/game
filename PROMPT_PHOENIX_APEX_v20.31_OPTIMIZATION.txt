@@ -1,0 +1,394 @@
+PHOENIX APEX — FULL SYSTEM OPTIMIZATION
+MISSION: CORE INTELLIGENCE REBUILD & ANTI-GÃY ENHANCEMENT
+Target: PHOENIX_APEX_v20.30.2.html
+
+0. EXECUTION DIRECTIVE — CHỈ THỊ THỰC THI
+
+Bạn được giao nhiệm vụ nâng cấp trực tiếp toàn bộ công cụ PHOENIX APEX từ file HTML được đính kèm.
+
+Đây không phải yêu cầu tư vấn, đánh giá sơ bộ hoặc đưa ra danh sách đề xuất. Hãy trực tiếp kiểm toán, thiết kế lại, chỉnh sửa mã nguồn và kiểm thử sản phẩm hoàn chỉnh.
+
+Nguyên tắc:
+- Không hỏi xác nhận trước khi thực hiện.
+- Không dừng lại sau khi đưa ra phân tích.
+- Không chỉ viết kế hoạch hoặc mã giả.
+- Không yêu cầu người dùng tự thực hiện những bước kỹ thuật thông thường.
+- Chủ động lựa chọn phương án kỹ thuật tốt nhất trong phạm vi mục tiêu.
+- Tận dụng mã nguồn và công cụ có sẵn.
+- Không tự ý loại bỏ chức năng cốt lõi.
+- Không tạo thêm module chỉ để tăng số lượng tính năng.
+- Không báo cáo hoàn thành khi chưa thực sự chỉnh sửa và kiểm tra.
+- Nếu thiếu quyền truy cập hoặc dữ liệu, hoàn thành các phần độc lập còn lại và ghi rõ giới hạn.
+
+ĐÍCH ĐẾN: Một PHOENIX APEX tinh gọn hơn, thông minh hơn, hữu ích hơn và tập trung mạnh hơn vào phân tích rủi ro gãy.
+
+I. KIỂM TOÁN TOÀN BỘ KIẾN TRÚC
+
+Đọc và kiểm tra toàn bộ file, không chỉ các đoạn code chính hoặc module hiển thị.
+
+Phạm vi:
+1. HTML và cấu trúc giao diện.
+2. CSS và hệ thống thiết kế.
+3. JavaScript và toàn bộ module.
+4. Formula Engine.
+5. Championship và Real Data Challenge.
+6. Production Score và cơ chế xếp hạng.
+7. 30 công thức và hệ thống 20 phòng.
+8. Unified Frame T1 → T3.
+9. Prediction Lock.
+10. Statistical Validity.
+11. Overfitting Diagnostics.
+12. Live Monitoring.
+13. Executive Summary.
+14. Walk-forward Validation.
+15. Holdout Audit.
+16. Ranking Robustness.
+17. Data Lifecycle.
+18. Explanation Trace.
+19. Reproducibility Manifest.
+20. Integration Consistency.
+21. Full Workflow và Test Registry.
+22. Anti-Gãy V2.
+23. Lưu trữ, import/export, đồng bộ dữ liệu và PWA.
+
+Dựng bản đồ phụ thuộc giữa các module để xác định:
+- Module đang thực sự được sử dụng.
+- Module chỉ tồn tại nhưng ít hoặc không được gọi.
+- Module trùng lặp chức năng.
+- Module có dữ liệu hữu ích nhưng chưa tích hợp vào kết quả chính.
+- Module tạo độ phức tạp không cần thiết.
+- Module có nguy cơ xung đột trạng thái, dữ liệu hoặc thuật toán.
+
+Không đánh đồng code dài với code hữu ích.
+
+II. TÁI CẤU TRÚC GIAO DIỆN — EXTREME UX SIMPLIFICATION
+
+Mục tiêu: chuyển từ mô hình nhiều khu vực kỹ thuật thành một trung tâm điều khiển và một hệ thống phân tích tập trung.
+
+Người dùng cần nhanh chóng hiểu:
+- Hệ thống hiện đánh giá như thế nào?
+- Công thức nào đang được đề xuất?
+- Nguy cơ gãy hiện tại ra sao?
+- Vì sao hệ thống đưa ra đánh giá đó?
+- 20 phòng có chất lượng thế nào?
+- Có nên tiếp tục theo dõi hay nên dừng?
+- Dữ liệu nào đang làm hệ thống đánh giá rủi ro?
+
+Phân loại các khu vực Kiểm định & Đánh giá, Giám sát & Cảnh báo, Báo cáo & Nhật ký, Self Test, kiểm tra tích hợp và báo cáo kỹ thuật thành:
+
+A. CHẠY NỀN
+Các thuật toán hỗ trợ đánh giá công thức, độ tin cậy, phát hiện bất thường và kiểm soát nguy cơ gãy phải hoạt động tự động, không bắt người dùng mở từng tab.
+
+B. TÍCH HỢP
+Hợp nhất các module tương đồng thành quy trình phân tích thống nhất, tránh chạy trùng dữ liệu và tính toán nhiều lần.
+
+C. LOẠI BỎ
+Loại bỏ khỏi giao diện hoặc mã nguồn những chức năng dư thừa, trùng lặp, không có giá trị sử dụng sau khi xác minh không còn phụ thuộc.
+
+Không xóa cơ chế kiểm thử, bảo vệ dữ liệu hoặc kiểm định cần thiết chỉ vì chúng ít được sử dụng.
+
+Cấu trúc giao diện ưu tiên:
+1. TỔNG QUAN: nhập dữ liệu, kết quả đề xuất, Unified Frame, Prediction Lock, điểm rủi ro gãy và kết luận.
+2. PHÂN TÍCH & ANTI-GÃY: nguy cơ gãy, tín hiệu rủi ro, chất lượng công thức, so sánh xác suất nền, hiệu suất ngoài mẫu và dấu hiệu suy giảm.
+3. 20 PHÒNG: chất lượng, nguy cơ gãy, độ ổn định, overfitting và hiệu suất kiểm định ngoài mẫu.
+4. CHI TIẾT NÂNG CAO: thông tin giải thích bất thường, mặc định thu gọn.
+
+Các tab kiểm định, giám sát và báo cáo không còn là khu vực điều hướng chính nếu có thể thay bằng phân tích nền.
+
+III. BACKGROUND ANALYSIS ENGINE
+
+Xây dựng bộ điều phối phân tích nền thống nhất:
+1. Nhận dữ liệu mới.
+2. Kiểm tra dữ liệu.
+3. Cập nhật Formula Engine.
+4. Tính toán 30 công thức.
+5. Xếp hạng 20 phòng.
+6. Cập nhật Unified Frame.
+7. Đồng bộ Prediction Lock.
+8. Phân tích chất lượng thống kê.
+9. Kiểm tra overfitting và độ ổn định.
+10. Phân tích rủi ro gãy.
+11. Cập nhật kết quả tổng hợp.
+12. Chỉ hiển thị thông tin có giá trị hành động.
+
+Yêu cầu:
+- Tự chạy sau khi nhập dữ liệu hợp lệ.
+- Không bắt người dùng mở nhiều module.
+- Không chạy lại toàn bộ hệ thống khi chỉ thay đổi giao diện.
+- Cache theo fingerprint dữ liệu và phiên bản thuật toán.
+- Hủy tác vụ cũ khi dữ liệu thay đổi.
+- Chống race condition.
+- Không hiển thị kết quả cũ như kết quả mới.
+- Phép tính nặng chạy bất đồng bộ hoặc chia nhỏ.
+- Không khóa giao diện.
+- Giới hạn CPU và bộ nhớ.
+- Ưu tiên offline và kiến trúc HTML hiện tại.
+
+Tận dụng API hiện có; không tạo module lớn không cần thiết.
+
+IV. CORE INTELLIGENCE — NÂNG CẤP CỐT LÕI PHÂN TÍCH
+
+Kiểm toán Production Score hiện tại:
+
+0.55 × T1 + 0.25 × SafeWR + 0.12 × ChallengeWR + 0.08 × (1 − GAY)
+
+Và:
+
+BreakPenalty = 2 × GAY + 0.05 × GAY²
+
+Đánh giá:
+- Trọng số có hợp lý không?
+- Có tính trùng chỉ số không?
+- Công thức có thể xếp hạng cao dù nguy cơ gãy lớn không?
+- Điểm số có ổn định khi dữ liệu thay đổi không?
+- Có chênh lệch lớn giữa in-sample và out-of-sample không?
+- Có lợi thế giả do thử quá nhiều phương án không?
+
+Chỉ thay đổi trọng số khi có bằng chứng thực nghiệm. Không tùy tiện tối ưu điểm số.
+
+Phân tích 30 công thức, không chỉ nhìn tỷ lệ trúng tổng thể:
+- T1, T2, T3.
+- Tỷ lệ gãy.
+- Chuỗi gãy dài nhất.
+- Khoảng cách giữa các lần gãy.
+- Phân bố gãy theo thời gian.
+- Hiệu suất theo cửa sổ dữ liệu.
+- Độ ổn định thứ hạng.
+- Độ nhạy khi thêm hoặc bỏ dữ liệu.
+- Độ tin cậy của cỡ mẫu.
+- Walk-forward và holdout.
+- Khả năng duy trì hiệu suất trên dữ liệu mới.
+
+Xác định công thức đẹp trong quá khứ nhưng không duy trì hiệu suất trên dữ liệu kiểm định độc lập.
+
+Cải tiến lựa chọn 20 phòng bằng cách đánh giá độ ổn định, rủi ro gãy, hiệu suất ngoài mẫu, độ tin cậy thống kê, mức độ trùng lặp và độ nhạy dữ liệu. Không mặc định vị trí số 1 là công thức tốt nhất.
+
+V. ANTI-GÃY ENGINE — ƯU TIÊN TỐI ĐA
+
+Kiểm toán:
+- PHOENIX_APEX_ANTIGAY_V2.
+- PHOENIX_APEX_ANTIGAY_V2_UI.
+- Drift.
+- Runs Test.
+- Hazard.
+- Monte Carlo.
+- Streak.
+- State Machine.
+- NORMAL / WATCH / ALERT / RECOVERY.
+- Shadow comparison.
+
+Đánh giá:
+1. Tín hiệu có thực sự độc lập không?
+2. Trọng số bằng nhau có cơ sở không?
+3. Ngưỡng ALERT 0.70 và WATCH 0.55 có hợp lý không?
+4. Số vòng Monte Carlo có đủ độ phân giải không?
+5. State Machine có giữ trạng thái liên tục không?
+6. Có sử dụng thông tin tương lai không?
+7. Cách chọn công thức có làm sai lệch đánh giá lịch sử không?
+8. Shadow API có tích hợp vào luồng phân tích thực tế không?
+9. Lịch sử cảnh báo có được ghi nhận và đối chiếu không?
+10. Tín hiệu nào tạo nhiễu mà không cải thiện đánh giá?
+
+Không mặc định giữ Anti-Gãy V2 nếu thuật toán chưa đủ tốt.
+
+Nâng cấp thành Risk Intelligence Engine có khả năng:
+- Đánh giá mức độ nguy hiểm hiện tại.
+- Phát hiện suy giảm từng công thức.
+- Phát hiện chuỗi kết quả bất thường.
+- Phát hiện thay đổi phân phối.
+- So sánh với mô hình ngẫu nhiên nền.
+- Ước lượng độ bất định.
+- Phát hiện tín hiệu không đáng tin cậy.
+- Phân biệt biến động ngẫu nhiên với bằng chứng thay đổi thống kê.
+
+Phân tích nhiều cửa sổ: ngắn hạn, trung hạn, dài hạn và toàn bộ lịch sử. Không kết luận chỉ từ một vài kỳ liên tiếp không thuận lợi.
+
+Cơ chế kiểm soát:
+- Khi nào tiếp tục quan sát.
+- Khi nào cảnh giác.
+- Khi nào tạm dừng.
+- Khi nào dữ liệu chưa đủ kết luận.
+- Khi nào công thức mất lợi thế đã được xác nhận.
+
+Không dùng tăng số tay, tăng mức cược hoặc gỡ lỗ để che giấu hiệu suất kém.
+
+Nếu giảm mức phơi nhiễm bằng cách bỏ qua cơ hội, phải tính cả số cơ hội bị bỏ, số lần gãy tránh được, lợi nhuận kỳ vọng và chi phí bỏ qua. Không chỉ nhìn tỷ lệ trúng của những lần được giữ lại.
+
+VI. CHỐNG LOOK-AHEAD BIAS VÀ OVERFITTING
+
+Mỗi quyết định dự đoán phải được ghi nhận trước khi kết quả tương ứng xuất hiện.
+
+Bắt buộc:
+- Không chọn công thức bằng toàn bộ lịch sử rồi dùng chính lịch sử đó để tuyên bố có hiệu quả dự báo.
+- Không sử dụng kết quả tương lai để tính trạng thái rủi ro quá khứ.
+- Không thay đổi bộ 4 chạm giữa T1, T2 và T3 trong cùng khung.
+- Không dùng dữ liệu kiểm định để điều chỉnh tham số rồi gọi đó là kiểm định độc lập.
+- Không loại bỏ lần gãy bất lợi khỏi dữ liệu.
+
+Thiết lập quy trình prequential:
+1. Khóa công thức và bộ 4 chạm trước kết quả.
+2. Ghi fingerprint dữ liệu.
+3. Ghi phiên bản engine.
+4. Ghi quyết định phân tích.
+5. Nhận kết quả mới.
+6. Chấm theo quyết định đã chốt.
+7. Cập nhật thống kê.
+8. Sau đó mới xây dựng dự đoán tiếp theo.
+
+Đối chiếu chiến lược mới và baseline trên cùng điều kiện. Tính cả tỷ lệ bỏ qua, mức phơi nhiễm và hiệu suất trên toàn bộ cơ hội ban đầu.
+
+VII. TÍNH NGẪU NHIÊN VÀ GIỚI HẠN DỰ BÁO
+
+Xác minh các giả định xác suất nền:
+- T1: 64%.
+- T2: 23,04%.
+- T3: 8,2944%.
+- Gãy: 4,6656%.
+
+Không mặc định các giá trị này đúng nếu chưa xác minh quy tắc xác suất thực tế.
+
+Phân biệt xác suất lý thuyết, tần suất quan sát, xác suất ước lượng, kết quả mô phỏng và hiệu suất dự báo ngoài mẫu.
+
+Dùng Monte Carlo, bootstrap và kiểm định phù hợp. Số vòng mô phỏng phải đủ độ phân giải, không chọn chỉ để tạo cảm giác chính xác.
+
+Mỗi kết luận quan trọng cần có cỡ mẫu, ước lượng, khoảng bất định, giả định nền và phương pháp kiểm định.
+
+Nếu dữ liệu không cho thấy lợi thế dự báo vượt ngẫu nhiên, phải kết luận trung thực.
+
+VIII. KẾT QUẢ PHÂN TÍCH
+
+Tạo kết quả tổng hợp trả lời:
+1. Đánh giá hiện tại: ổn định, cần theo dõi hay rủi ro cao?
+2. Nguyên nhân: yếu tố nào dẫn đến đánh giá?
+3. Chất lượng công thức: công thức nào có bằng chứng tốt hơn trên dữ liệu kiểm định?
+4. Nguy cơ gãy: dữ liệu, cỡ mẫu và độ bất định?
+5. Khuyến nghị: tiếp tục theo dõi, tạm dừng hay chưa đủ cơ sở?
+
+Mỗi kết luận chỉ giữ 2–4 lý do quan trọng nhất. Chi tiết chuyên sâu chỉ hiển thị khi người dùng mở rộng. Tránh ghi chú dài dòng, thuật ngữ không cần thiết và giải thích trùng lặp.
+
+IX. TỐI ƯU TRẢI NGHIỆM
+
+Kiểm tra số lần chạm, thời gian phân tích, thao tác một tay, kích thước chữ, khoảng cách nút, khả năng đọc bảng 20 phòng, cảnh báo, mở rộng chi tiết, nhập/xóa/khôi phục/xuất dữ liệu.
+
+Ưu tiên mobile-first, màn hình nhỏ. Không biến giao diện thành bảng điều khiển đầy con số. Mỗi khu vực phải có mục đích rõ ràng.
+
+X. BẢO TOÀN KIẾN TRÚC VÀ DỮ LIỆU
+
+- Bảo toàn Formula Engine nếu chưa có bằng chứng cần thay thế.
+- Bảo toàn Unified Frame và Prediction Lock.
+- Bảo toàn lưu trữ cục bộ, import/export, offline và PWA.
+- Không đổi định dạng đầu vào.
+- Giữ số 0 ở đầu.
+- Không làm mất lịch sử.
+- Không đổi storage key/schema nếu chưa có migration an toàn.
+- Sửa đúng module lỗi và kiểm tra thành phần phụ thuộc.
+- Không viết lại toàn bộ engine chỉ để đổi giao diện.
+
+XI. KIỂM THỬ VÀ NGHIỆM THU
+
+Không bỏ kiểm định chỉ vì người dùng không muốn nhìn thấy tab kiểm định. Chuyển kiểm thử cần thiết thành cơ chế nội bộ.
+
+Thực hiện:
+1. JavaScript syntax check.
+2. API toàn cục.
+3. Regression test.
+4. Parser và số 0 đầu.
+5. 30 công thức.
+6. 20 phòng.
+7. Tính duy nhất của 4 chạm.
+8. Unified Frame.
+9. Prediction Lock.
+10. Look-ahead bias.
+11. Anti-Gãy.
+12. Cache và dữ liệu cũ.
+13. localStorage.
+14. Import/export.
+15. Responsive mobile.
+16. Hiệu năng.
+17. Module trùng lặp và lỗi tích hợp.
+
+Kiểm tra nhẹ có thể chạy tự động. Kiểm tra nặng chạy theo lịch hợp lý hoặc khi cần.
+
+Giao diện thông thường chỉ cần trạng thái: Sẵn sàng, Đang phân tích, Đã hoàn thành, Có lỗi cần xử lý. Không hiển thị hàng loạt PASS/FAIL kỹ thuật.
+
+XII. TRIỂN KHAI VÀ QUẢN LÝ PHIÊN BẢN
+
+Chỉnh sửa trực tiếp file nguồn. Tạo file mới, dự kiến:
+
+PHOENIX_APEX_v20.31.0.html
+
+Không ghi đè file gốc.
+
+Đồng bộ release metadata, Build ID, Display version, Engine version, Test registry và version labels.
+
+Không để tiêu đề hiển thị một phiên bản nhưng API nội bộ nhận diện phiên bản khác.
+
+Không thêm phụ thuộc ngoài không cần thiết.
+
+Sau khi sửa:
+- Kiểm tra cấu trúc HTML và script.
+- Chạy các kiểm thử có thể thực hiện.
+- Đối chiếu chức năng trước và sau.
+- Sửa lỗi phát sinh.
+
+Không tuyên bố runtime đã xác minh nếu chỉ kiểm tra tĩnh.
+
+XIII. TIÊU CHÍ THÀNH CÔNG
+
+Giao diện:
+- Ít khu vực điều hướng hơn.
+- Giảm thông tin thừa.
+- Dễ thao tác trên điện thoại.
+- Trọng tâm phân tích nổi bật.
+
+Phân tích:
+- Quy trình xử lý thống nhất.
+- Phân tích quan trọng chạy tự động.
+- Kết luận có căn cứ thống kê.
+- Không sai lệch do dữ liệu cũ hoặc chạy trùng.
+
+Anti-Gãy:
+- Đánh giá dựa trên dữ liệu thực.
+- Có kiểm định ngoài mẫu.
+- Có đối chiếu baseline.
+- Chống look-ahead.
+- Đánh giá mức phơi nhiễm.
+- Không tuyên bố lợi thế khi chưa chứng minh.
+
+Mã nguồn:
+- Không lỗi hồi quy.
+- Không mất dữ liệu.
+- Không hỏng chức năng hiện có.
+- Có thể tái lập kết quả.
+
+XIV. BÁO CÁO KẾT THÚC
+
+Chỉ báo cáo:
+1. Đã nâng cấp: thành phần thực sự thay đổi.
+2. Đã tối ưu: khu vực được gộp, chạy nền hoặc loại bỏ.
+3. Anti-Gãy: cải tiến thực tế và kết quả kiểm chứng.
+4. Kiểm thử: số đạt, không đạt và chưa thể thực hiện.
+5. Giới hạn: vấn đề chưa xác minh hoặc chưa giải quyết.
+6. File hoàn thành: đường dẫn file HTML mới.
+
+Không viết báo cáo dài dòng hoặc liệt kê thay đổi nhỏ không có ý nghĩa.
+
+FINAL COMMAND
+
+Bắt đầu triển khai ngay trên PHOENIX_APEX_v20.30.2.html.
+
+Ưu tiên:
+1. Kiểm toán toàn bộ kiến trúc.
+2. Phát hiện vấn đề Core Intelligence và Anti-Gãy.
+3. Thiết kế hệ thống phân tích nền.
+4. Tinh giản giao diện và điều hướng.
+5. Nâng cấp phân tích 30 công thức và 20 phòng.
+6. Kiểm thử và phát hành.
+
+TÔI KHÔNG CẦN THÊM NHIỀU MODULE. TÔI CẦN MỘT HỆ THỐNG THỰC SỰ THÔNG MINH HƠN.
+
+Tập trung vào chất lượng phân tích, phát hiện rủi ro và kiểm soát gãy.
+
+Không đánh đổi độ chính xác để lấy giao diện đẹp. Không đánh đổi độ ổn định để lấy tính năng mới.
+
+THỰC THI TRỰC TIẾP. KHÔNG DỪNG Ở PHÂN TÍCH.

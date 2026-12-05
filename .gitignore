@@ -1,0 +1,28 @@
+# Secrets, credentials & environment files (NEVER commit)
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+*secret*
+*token*
+*password*
+credentials.json
+auth.json
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Logs, caches & temp files
+*.log
+tmp/
+temp/
+node_modules/
+chrome_test_profile/
