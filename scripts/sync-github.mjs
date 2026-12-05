@@ -144,15 +144,17 @@ function validateHtmlFiles(files) {
   return { summary, detectedVersion };
 }
 
+const LIVE_WEBSITE_URL = 'https://game-1c5m.netlify.app';
+
 function parseRemoteUrls(remoteUrl) {
-  if (!remoteUrl) return { repoUrl: null, pagesUrl: null };
+  if (!remoteUrl) return { repoUrl: null, pagesUrl: LIVE_WEBSITE_URL };
   // Handle https://github.com/user/repo(.git) or git@github.com:user/repo(.git)
   const m = remoteUrl.match(/github\.com[:/]([^/]+)\/([^/.]+)(?:\.git)?$/i);
-  if (!m) return { repoUrl: remoteUrl, pagesUrl: null };
+  if (!m) return { repoUrl: remoteUrl, pagesUrl: LIVE_WEBSITE_URL };
   const owner = m[1], repo = m[2];
   return {
     repoUrl: `https://github.com/${owner}/${repo}`,
-    pagesUrl: `https://${owner.toLowerCase()}.github.io/${repo}/`
+    pagesUrl: LIVE_WEBSITE_URL
   };
 }
 
