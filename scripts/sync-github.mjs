@@ -25,7 +25,6 @@ const CUSTOM_MSG = msgIdx >= 0 ? args[msgIdx + 1] : null;
 
 const PROTECTED_FILES = [
   'PHOENIX_APEX_v20.30.2.html',
-  'PHOENIX_APEX_v20.31.0.html',
   'README_PHOENIX_APEX.txt'
 ];
 
@@ -136,7 +135,7 @@ function validateHtmlFiles(files) {
 
     // Extract latest version if present
     const vmMatch = content.match(/var\s+VERSION\s*=\s*['"]([0-9]+\.[0-9]+\.[0-9]+)['"]/);
-    if (vmMatch && rel.includes('v20.31')) detectedVersion = 'v' + vmMatch[1];
+    if (vmMatch) detectedVersion = 'v' + vmMatch[1];
 
     summary.push({ file: rel, scripts: scriptCount, uniqueIds: seen.size, ok: true });
   }
