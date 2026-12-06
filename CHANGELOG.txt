@@ -1,0 +1,41 @@
+PHOENIX APEX v20.32.0 — RISK GOVERNANCE & NESTED PREQUENTIAL CONTROL
+CHANGELOG (2026-12-06)
+
+Source preserved untouched: PHOENIX_APEX_v20.30.2.html (internal v20.31.0)
+Release output:             PHOENIX_APEX_v20.32.0_RISK_GOVERNANCE.html
+
+1. NEW MODULE: PHOENIX_APEX_RISK_GOVERNANCE (#apx-32-risk-governance)
+   - verifyTail2Exhaustive(): Exhaustive C(10,4)=210 x 100 TAIL2 probability contract proof + FULL5 separation.
+   - exactLongestStreakCdf() / exactStreakMidP(): Exact DP longest-streak distribution (eliminates MC sampling noise).
+   - computeSignals() / compositeScore(): Pruned redundant regimeDrift to diagnostic-only; 4 calibrated core signals.
+   - replayFullStateHistory(): Decouples state machine continuity from chart window cuts (45/60/90/120 invariant).
+   - nestedPrequential() / selectCausalCandidate(): Strict causal formula selection + risk decision before observing outcome.
+   - verifyFuturePerturbation(): Future-perturbation invariance audit proving zero look-ahead leakage.
+   - scorePolicyOnEpochs() / pairedBlockBootstrapCI() / compareAllPolicies(): Paired 5-policy scorecard
+     (Baseline, Legacy V2, V31 Risk Intelligence, Canonical Governance, Random-Skip Matched-Rate) with block bootstrap CI.
+   - analyzeSignalsAndCalibration(): Pearson correlation matrix, leave-one-signal-out ablation, and null FAR calibration.
+   - evaluate(): Single canonical risk verdict API supporting NORMAL, WATCH, ALERT, RECOVERY, INSUFFICIENT, DATA_INVALID, STALE.
+   - selfTest(): Full RG-01..RG-20 governance verification suite.
+
+2. NEW MODULE: Canonical Risk UI Bridge (#apx-32-ui-bridge)
+   - Displays single Canonical Risk Governance strip (v20.32) with Legacy V2 and V31 explicitly labeled as comparators.
+   - Immediately marks risk display STALE upon #data mutation before re-analysis completes.
+
+3. HARDENED MODULE: Central Test Registry (#apx-30-test-registry)
+   - Updated inventory to 22 registered suites (added suite 22: risk-governance RG-01..RG-20).
+   - Replaced silent duplicate-ID renaming with strict collision FAIL + report.collisions tracking.
+   - Namespaced legacy release-gate captured checks (REL-*) eliminating 8 MON-01..08 collisions.
+   - Added empty-suite FAIL guard, 15s per-suite timeout, and PHOENIX_APEX_REGISTER_TEST_SUITE alias.
+
+4. METADATA SYNCHRONIZATION
+   - Unified title, PHOENIX_APEX_VERSION (APEX_20.32.0_RISK_GOVERNANCE), PHOENIX_APEX_DISPLAY_VERSION (20.32.0),
+     BUILD_ID (APEX-20.32.0-2026-12-06), generatedAt (2026-12-06T23:17:35+07:00), and IC-01/IC-06 checks.
+
+5. DELIVERABLE ARTIFACTS GENERATED
+   - PHOENIX_APEX_v20.32.0_RISK_GOVERNANCE.html
+   - RISK_GOVERNANCE_AUDIT.txt
+   - RISK_CALIBRATION_REPORT.json
+   - NESTED_PREQUENTIAL_REPORT.json
+   - EXPOSURE_COMPARISON_REPORT.json
+   - TEST_REGISTRY_REPORT.json
+   - CHANGELOG.txt

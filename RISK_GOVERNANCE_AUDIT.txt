@@ -1,0 +1,52 @@
+PHOENIX APEX v20.32.0 — RISK GOVERNANCE AUDIT REPORT
+Generated: 2026-12-06T23:17:35+07:00
+Source Audited: D:\game\PHOENIX_APEX_v20.30.2.html (canonical internal version: 20.31.0)
+Output Release: D:\game\PHOENIX_APEX_v20.32.0_RISK_GOVERNANCE.html
+
+============================================================
+1. VERSION PROVENANCE TABLE
+============================================================
+Item                      | Source (v20.30.2 file)         | v20.32.0 Release
+--------------------------|--------------------------------|----------------------------------
+File Name                 | PHOENIX_APEX_v20.30.2.html     | PHOENIX_APEX_v20.32.0_RISK_GOVERNANCE.html
+HTML <title>              | PHOENIX 4C MAX · APEX v20.31.0 | PHOENIX 4C MAX · APEX v20.32.0 · RISK GOVERNANCE
+PHOENIX_APEX_VERSION      | APEX_20.31.0_CORE_INTELLIGENCE | APEX_20.32.0_RISK_GOVERNANCE
+PHOENIX_APEX_DISPLAY_VER  | 20.31.0                        | 20.32.0
+BUILD_ID                  | APEX-20.31.0-2026-12-05        | APEX-20.32.0-2026-12-06
+generatedAt               | 2026-12-05T00:00:00+08:00      | 2026-12-06T23:17:35+07:00 (live +07:00)
+Test Registry Version     | APEX_20.31.0_TEST_REGISTRY     | APEX_20.32.0_TEST_REGISTRY
+Test Suites Count         | 21 (header wrongly said 18)    | 22 (21 legacy + RG-01..RG-20)
+
+============================================================
+2. AUDIT FINDINGS TABLE (PHASE 0 - PHASE 7)
+============================================================
+
+ID     | Severity | Module                     | Root Cause                                                   | Required Fix & Status
+-------|----------|----------------------------|--------------------------------------------------------------|------------------------------------------------------
+AUD-01 | CRITICAL | BG_ENGINE / RISK_INTEL     | Formula recId selected on full history before prequential    | FIXED (VERIFIED): Implemented nestedPrequential()
+       |          |                            | replay (selection look-ahead bias).                          | selecting formula strictly from prefix[0..t-1] + RG-03/04.
+AUD-02 | CRITICAL | ANTIGAY_V2 vs RISK_INTEL   | Two parallel risk engines with conflicting weights, windows, | FIXED (VERIFIED): Unified under ONE canonical verdict
+       |          |                            | thresholds (0.55/0.70 vs 0.56/0.72) and state histories.     | PHOENIX_APEX_RISK_GOVERNANCE; legacy labeled comparator.
+AUD-03 | CRITICAL | ANTIGAY_V2_UI              | State machine reset to NORMAL at chart window start (45f).   | FIXED (VERIFIED): replayFullStateHistory() decoupled from
+       |          |                            |                                                              | chart slicing; verified invariant across 45/60/90/120 (RG-06).
+AUD-04 | HIGH     | RISK_INTELLIGENCE (v31)    | Thresholds (0.56/0.72) & 5 signals uncalibrated on null;     | FIXED (VERIFIED): Pruned regimeDrift to diagnostic-only,
+       |          |                            | high frame FAR (11.9% at 0.78) and MC sampling variance.     | replaced MC with exact DP longest-streak + calibrated 0.66/0.83.
+AUD-05 | HIGH     | TEST_REGISTRY              | Silent duplicate test ID renaming hid 8 real MON-01..08      | FIXED (VERIFIED): Strict collision FAIL in runner +
+       |          |                            | collisions between monitoring & release-gate; header said 18.| namespaced legacy capture (REL-*); 0 collisions across 263 tests.
+AUD-06 | HIGH     | TEST_REGISTRY              | Empty suite silently passed; no per-suite timeout; missing   | FIXED (VERIFIED): Added empty-suite FAIL, 15s timeout,
+       |          |                            | PHOENIX_APEX_REGISTER_TEST_SUITE alias.                      | rich statuses, and alias export (RG-17/RG-18).
+AUD-07 | HIGH     | RISK_GOVERNANCE cache      | Empty valid draws with invalid tokens hit empty-input cache  | FIXED (VERIFIED): DATA_INVALID checked before cache +
+       |          |                            | and returned INSUFFICIENT instead of DATA_INVALID.           | invalidCount included in cacheKeyFor() (RG-14).
+AUD-08 | MEDIUM   | UI Verdict / Bridge        | Stale risk state could persist after data edit before rerun. | FIXED (VERIFIED): Immediate STALE marker on #data input
+       |          |                            |                                                              | mutation; synchronized status bar chip.
+AUD-09 | MEDIUM   | Release Metadata           | Hardcoded stale date/timezone (+08:00) and file/title drift. | FIXED (VERIFIED): Synchronized to 20.32.0 & +07:00 live time.
+AUD-10 | LOW      | Probability Contract       | TAIL2 vs FULL5 null assumptions not exhaustively verified.   | FIXED (VERIFIED): Exhaustive C(10,4)=210 x 100 proof (RG-01).
+
+============================================================
+3. HONEST LIMITATIONS & SHADOW GOVERNANCE BOUNDARY
+============================================================
+- All automated calibration, nested prequential, and paired exposure runs use deterministic synthetic/null fixtures.
+- Synthetic fixtures VERIFY code correctness, causal invariance (0 look-ahead), exact accounting, and null FAR bounds,
+  but DO NOT prove predictive edge on real unseen lottery data.
+- Canonical Risk Policy remains strictly in SHADOW_ONLY mode (productionPromotionAllowed: false).
+- No financial stake/bankroll/drawdown assumptions are made; all metrics are event/frame units only.

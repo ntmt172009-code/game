@@ -1,0 +1,208 @@
+{
+  "verificationStatus": "VERIFIED",
+  "generatedAt": "2026-12-06T16:28:29.172Z",
+  "build": {
+    "product": "PHOENIX 4C MAX · APEX",
+    "version": "20.32.0",
+    "releaseId": "APEX_20.32.0_RISK_GOVERNANCE",
+    "buildId": "APEX-20.32.0-2026-12-06",
+    "engine": "APEX_20.32.0_FORMULA_ENGINE",
+    "registry": "APEX_20.32.0_TEST_REGISTRY",
+    "riskModel": "APEX_20.32.0_RISK_GOVERNANCE",
+    "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+    "generatedAt": "2026-12-06T23:17:35+07:00"
+  },
+  "probabilityContract": {
+    "ok": true,
+    "subsetsChecked": 210,
+    "exactMatchCount": 210,
+    "minHitsPer100": 64,
+    "maxHitsPer100": 64,
+    "theoreticalNullTAIL2": {
+      "target": "TAIL2",
+      "assumption": "i.i.d. uniform 2-digit tail (00..99), 4 distinct locked touches across T1..T3",
+      "miss1": 0.36,
+      "t1": 0.64,
+      "t2": 0.2304,
+      "t3": 0.082944,
+      "gay": 0.046655999999999996,
+      "winrate": 0.953344
+    },
+    "theoreticalNullFULL5": {
+      "target": "FULL5",
+      "assumption": "i.i.d. uniform 5-digit draw (00000..99999), 4 distinct locked touches",
+      "miss1": 0.07775999999999998,
+      "t1": 0.9222400000000001,
+      "gay": 0.0004701849845759997
+    },
+    "full5ObservedSampleRate": 0.915,
+    "tail2AndFull5Separated": true,
+    "epistemicDistinctions": [
+      "theoreticalNullProbability",
+      "observedHistoricalFrequency",
+      "estimatedConditionalRiskScore",
+      "monteCarloEstimate",
+      "outOfSamplePredictivePerformance"
+    ]
+  },
+  "calibration": {
+    "version": "APEX_20.32.0_RISK_GOVERNANCE",
+    "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+    "nullModel": {
+      "target": "TAIL2",
+      "assumption": "i.i.d. uniform 2-digit tail (00..99), 4 distinct locked touches across T1..T3",
+      "miss1": 0.36,
+      "t1": 0.64,
+      "t2": 0.2304,
+      "t3": 0.082944,
+      "gay": 0.046655999999999996,
+      "winrate": 0.953344
+    },
+    "seed": 20325555,
+    "nullTrajectories": 150,
+    "trajectoryLen": 60,
+    "thresholds": {
+      "watchEntry": 0.66,
+      "alertEntry": 0.83,
+      "watchExit": 0.5,
+      "alertExit": 0.58,
+      "recoveryFrames": 3
+    },
+    "nullCalibration": {
+      "frameFalseAlertRate": 0.0701,
+      "trajectoryFalseAlertRate": 0.1133,
+      "stressDetectionRate22pct": 0.4667
+    },
+    "exactDPvsMonteCarlo": {
+      "exactCdfLongestStreakLe1_N60": 0.884116,
+      "mc2000Estimate": 0.889,
+      "mcAbsError": 0.004884,
+      "note": "Canonical engine uses exact binomial mid-p and exact DP longest-streak (zero MC sampling variance)."
+    },
+    "signalCorrelationMatrix": {
+      "recentBreakExact": {
+        "recentBreakExact": 1,
+        "handHazard": 0.6793,
+        "clusterRuns": 0.0743,
+        "streakExactDP": 0.2868,
+        "regimeDrift": 0.3742
+      },
+      "handHazard": {
+        "recentBreakExact": 0.6793,
+        "handHazard": 1,
+        "clusterRuns": -0.0108,
+        "streakExactDP": 0.292,
+        "regimeDrift": 0.3573
+      },
+      "clusterRuns": {
+        "recentBreakExact": 0.0743,
+        "handHazard": -0.0108,
+        "clusterRuns": 1,
+        "streakExactDP": 0.6934,
+        "regimeDrift": 0.0057
+      },
+      "streakExactDP": {
+        "recentBreakExact": 0.2868,
+        "handHazard": 0.292,
+        "clusterRuns": 0.6934,
+        "streakExactDP": 1,
+        "regimeDrift": -0.072
+      },
+      "regimeDrift": {
+        "recentBreakExact": 0.3742,
+        "handHazard": 0.3573,
+        "clusterRuns": 0.0057,
+        "streakExactDP": -0.072,
+        "regimeDrift": 1
+      }
+    },
+    "leaveOneOutAblation": [
+      {
+        "droppedSignal": "recentBreakExact",
+        "separationFull": 0.2795,
+        "separationWithout": 0.2228,
+        "incrementalSeparation": 0.0567
+      },
+      {
+        "droppedSignal": "handHazard",
+        "separationFull": 0.2795,
+        "separationWithout": 0.2533,
+        "incrementalSeparation": 0.0262
+      },
+      {
+        "droppedSignal": "clusterRuns",
+        "separationFull": 0.2795,
+        "separationWithout": 0.3274,
+        "incrementalSeparation": -0.0479
+      },
+      {
+        "droppedSignal": "streakExactDP",
+        "separationFull": 0.2795,
+        "separationWithout": 0.3015,
+        "incrementalSeparation": -0.022
+      }
+    ],
+    "prunedDiagnosticOnly": [
+      "regimeDrift"
+    ]
+  },
+  "stressTests": [
+    {
+      "n": 5,
+      "state": "INSUFFICIENT",
+      "score": 0.5,
+      "sampleSufficient": false
+    },
+    {
+      "n": 8,
+      "state": "INSUFFICIENT",
+      "score": 0.5,
+      "sampleSufficient": false
+    },
+    {
+      "n": 10,
+      "state": "INSUFFICIENT",
+      "score": 0.5,
+      "sampleSufficient": false
+    },
+    {
+      "n": 15,
+      "state": "INSUFFICIENT",
+      "score": 0.5,
+      "sampleSufficient": false
+    },
+    {
+      "n": 30,
+      "state": "INSUFFICIENT",
+      "score": 0.5,
+      "sampleSufficient": false
+    },
+    {
+      "n": 60,
+      "state": "NORMAL",
+      "score": 0.6443,
+      "sampleSufficient": true
+    },
+    {
+      "n": 90,
+      "state": "NORMAL",
+      "score": 0.4743,
+      "sampleSufficient": true
+    },
+    {
+      "n": 150,
+      "state": "NORMAL",
+      "score": 0.2414,
+      "sampleSufficient": true
+    }
+  ],
+  "edgeSequenceStates": {
+    "allHit": "NORMAL",
+    "allGay": "ALERT",
+    "alternating": "ALERT",
+    "clustered": "ALERT"
+  },
+  "limitations": [
+    "Synthetic/null calibration only; does not prove predictive advantage on real unseen lottery data."
+  ]
+}

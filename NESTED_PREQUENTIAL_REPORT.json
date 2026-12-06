@@ -1,0 +1,117 @@
+{
+  "verificationStatus": "VERIFIED",
+  "generatedAt": "2026-12-06T16:28:29.172Z",
+  "build": {
+    "product": "PHOENIX 4C MAX · APEX",
+    "version": "20.32.0",
+    "releaseId": "APEX_20.32.0_RISK_GOVERNANCE",
+    "buildId": "APEX-20.32.0-2026-12-06",
+    "engine": "APEX_20.32.0_FORMULA_ENGINE",
+    "registry": "APEX_20.32.0_TEST_REGISTRY",
+    "riskModel": "APEX_20.32.0_RISK_GOVERNANCE",
+    "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+    "generatedAt": "2026-12-06T23:17:35+07:00"
+  },
+  "nestedPrequential": {
+    "version": "APEX_20.32.0_RISK_GOVERNANCE",
+    "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+    "syntheticFixture": true,
+    "seed": 2032160,
+    "totalDraws": 160,
+    "minWarmup": 25,
+    "candidatePoolSize": 10,
+    "epochsCount": 90,
+    "finalState": "NORMAL",
+    "futurePerturbationTest": {
+      "ok": true,
+      "splitDrawIndex": 100,
+      "checkedEpochs": 51,
+      "mismatches": []
+    },
+    "sampleFirst5Epochs": [
+      {
+        "epoch": 1,
+        "start": 25,
+        "end": 25,
+        "formulaId": "F6",
+        "touches": [
+          2,
+          6,
+          7,
+          9
+        ],
+        "preScore": 0.5,
+        "preState": "INSUFFICIENT",
+        "decision": "INSUFFICIENT",
+        "outcome": "T1"
+      },
+      {
+        "epoch": 2,
+        "start": 26,
+        "end": 27,
+        "formulaId": "F1",
+        "touches": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "preScore": 0.5,
+        "preState": "INSUFFICIENT",
+        "decision": "INSUFFICIENT",
+        "outcome": "T2"
+      },
+      {
+        "epoch": 3,
+        "start": 28,
+        "end": 29,
+        "formulaId": "F1",
+        "touches": [
+          2,
+          6,
+          7,
+          9
+        ],
+        "preScore": 0.5,
+        "preState": "INSUFFICIENT",
+        "decision": "INSUFFICIENT",
+        "outcome": "T2"
+      },
+      {
+        "epoch": 4,
+        "start": 30,
+        "end": 30,
+        "formulaId": "F6",
+        "touches": [
+          3,
+          6,
+          7,
+          8
+        ],
+        "preScore": 0.5,
+        "preState": "INSUFFICIENT",
+        "decision": "INSUFFICIENT",
+        "outcome": "T1"
+      },
+      {
+        "epoch": 5,
+        "start": 31,
+        "end": 33,
+        "formulaId": "X6",
+        "touches": [
+          2,
+          6,
+          8,
+          9
+        ],
+        "preScore": 0.493649,
+        "preState": "INSUFFICIENT",
+        "decision": "INSUFFICIENT",
+        "outcome": "T3"
+      }
+    ]
+  },
+  "limitations": [
+    "Evaluated on deterministic synthetic fixture (seed 2032160) to verify zero look-ahead and causal invariance; not real historical lottery data."
+  ]
+}

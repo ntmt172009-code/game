@@ -1,0 +1,297 @@
+{
+  "verificationStatus": "VERIFIED",
+  "generatedAt": "2026-12-06T16:28:29.172Z",
+  "build": {
+    "product": "PHOENIX 4C MAX · APEX",
+    "version": "20.32.0",
+    "releaseId": "APEX_20.32.0_RISK_GOVERNANCE",
+    "buildId": "APEX-20.32.0-2026-12-06",
+    "engine": "APEX_20.32.0_FORMULA_ENGINE",
+    "registry": "APEX_20.32.0_TEST_REGISTRY",
+    "riskModel": "APEX_20.32.0_RISK_GOVERNANCE",
+    "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+    "generatedAt": "2026-12-06T23:17:35+07:00"
+  },
+  "browserRuntimeE2E": {
+    "status": "VERIFIED",
+    "viewport": "390x844",
+    "consoleErrors": [],
+    "pageExceptions": [],
+    "details": {
+      "stripAfterAnalyze": "Canonical Risk (v20.32): ALERT · Risk score 0,68/1 · Nested 0-lookahead 28 khungComparator: Legacy V2: ALERT (0,74) | V31: ALERT (0,58)",
+      "hasCanonicalStrip": true,
+      "staleTriggeredOnEdit": true,
+      "mobileOverflowPx": 0
+    }
+  },
+  "acceptanceVerdict": "PASS",
+  "gates": {
+    "edge": true,
+    "lookAhead": true,
+    "guards": true,
+    "tests": true
+  },
+  "testReport": {
+    "schema": "phoenix-apex-test-registry/v2",
+    "registry": "APEX_20.32.0_TEST_REGISTRY",
+    "build": {
+      "product": "PHOENIX 4C MAX · APEX",
+      "version": "20.32.0",
+      "releaseId": "APEX_20.32.0_RISK_GOVERNANCE",
+      "buildId": "APEX-20.32.0-2026-12-06",
+      "engine": "APEX_20.32.0_FORMULA_ENGINE",
+      "registry": "APEX_20.32.0_TEST_REGISTRY",
+      "riskModel": "APEX_20.32.0_RISK_GOVERNANCE",
+      "policyVersion": "RG_POLICY_V1_SHADOW_LOCKED",
+      "generatedAt": "2026-12-06T23:17:35+07:00"
+    },
+    "startedAt": "2026-12-06T16:27:46.526Z",
+    "durationMs": 19240.7,
+    "suites": [
+      {
+        "id": "core-engine",
+        "name": "Core Engine (F1–F10)",
+        "layer": "engine",
+        "status": "PASS",
+        "total": 20,
+        "pass": 20,
+        "fail": 0,
+        "ms": 298.9
+      },
+      {
+        "id": "x-selectors",
+        "name": "Formula pool X1–X20",
+        "layer": "engine",
+        "status": "PASS",
+        "total": 7,
+        "pass": 7,
+        "fail": 0,
+        "ms": 25.3
+      },
+      {
+        "id": "frame-model",
+        "name": "Event-driven Frame Model",
+        "layer": "release",
+        "status": "PASS",
+        "total": 5,
+        "pass": 5,
+        "fail": 0,
+        "ms": 513
+      },
+      {
+        "id": "prediction-lock",
+        "name": "Prediction Lock & Audit",
+        "layer": "release",
+        "status": "PASS",
+        "total": 7,
+        "pass": 7,
+        "fail": 0,
+        "ms": 64.5
+      },
+      {
+        "id": "championship",
+        "name": "Formula Championship 17.1",
+        "layer": "championship",
+        "status": "PASS",
+        "total": 9,
+        "pass": 9,
+        "fail": 0,
+        "ms": 1432.2
+      },
+      {
+        "id": "real-data",
+        "name": "Real-data Challenge 18.1",
+        "layer": "real-data-challenge",
+        "status": "PASS",
+        "total": 10,
+        "pass": 10,
+        "fail": 0,
+        "ms": 1339
+      },
+      {
+        "id": "statistics",
+        "name": "Statistical Validity",
+        "layer": "statistical",
+        "status": "PASS",
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "ms": 26.2
+      },
+      {
+        "id": "overfitting",
+        "name": "Overfitting Diagnostics",
+        "layer": "overfitting",
+        "status": "PASS",
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "ms": 573.6
+      },
+      {
+        "id": "monitoring",
+        "name": "Live Monitoring",
+        "layer": "monitoring",
+        "status": "PASS",
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "ms": 141.1
+      },
+      {
+        "id": "walk-forward",
+        "name": "Walk-forward Validation",
+        "layer": "walk-forward",
+        "status": "PASS",
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "ms": 344.5
+      },
+      {
+        "id": "holdout",
+        "name": "Holdout Audit",
+        "layer": "holdout",
+        "status": "PASS",
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "ms": 191.1
+      },
+      {
+        "id": "robustness",
+        "name": "Robustness Audit",
+        "layer": "robustness",
+        "status": "PASS",
+        "total": 9,
+        "pass": 9,
+        "fail": 0,
+        "ms": 967.6
+      },
+      {
+        "id": "integrity-reproducibility",
+        "name": "Integrity & Reproducibility",
+        "layer": "integrity",
+        "status": "PASS",
+        "total": 23,
+        "pass": 23,
+        "fail": 0,
+        "ms": 406
+      },
+      {
+        "id": "manifest-comparison",
+        "name": "Manifest Comparison",
+        "layer": "manifest",
+        "status": "PASS",
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "ms": 0.5
+      },
+      {
+        "id": "integration-consistency",
+        "name": "Integration Consistency",
+        "layer": "integration",
+        "status": "PASS",
+        "total": 16,
+        "pass": 16,
+        "fail": 0,
+        "ms": 1.4
+      },
+      {
+        "id": "ui-summary",
+        "name": "Executive Summary UI",
+        "layer": "summary",
+        "status": "PASS",
+        "total": 2,
+        "pass": 2,
+        "fail": 0,
+        "ms": 0.6
+      },
+      {
+        "id": "release-gate",
+        "name": "Release Gate (legacy regression chain)",
+        "layer": "release",
+        "status": "PASS",
+        "total": 72,
+        "pass": 72,
+        "fail": 0,
+        "ms": 2611.7
+      },
+      {
+        "id": "antigay-v2",
+        "name": "Anti-Gãy V2 (shadow)",
+        "layer": "antigay",
+        "status": "PASS",
+        "total": 8,
+        "pass": 8,
+        "fail": 0,
+        "ms": 186.4
+      },
+      {
+        "id": "core-intelligence",
+        "name": "Core Intelligence (20.31.0)",
+        "layer": "intelligence",
+        "status": "PASS",
+        "total": 4,
+        "pass": 4,
+        "fail": 0,
+        "ms": 878.5
+      },
+      {
+        "id": "risk-intelligence",
+        "name": "Risk Intelligence Engine (20.31.0)",
+        "layer": "antigay",
+        "status": "PASS",
+        "total": 6,
+        "pass": 6,
+        "fail": 0,
+        "ms": 2.4
+      },
+      {
+        "id": "background-engine",
+        "name": "Background Analysis Engine (20.31.0)",
+        "layer": "engine",
+        "status": "PASS",
+        "total": 3,
+        "pass": 3,
+        "fail": 0,
+        "ms": 365.9
+      },
+      {
+        "id": "risk-governance",
+        "name": "Risk Governance & Nested Prequential (RG-01..RG-20)",
+        "layer": "governance",
+        "status": "PASS",
+        "total": 20,
+        "pass": 20,
+        "fail": 0,
+        "ms": 8870.3
+      }
+    ],
+    "suiteCount": 22,
+    "total": 263,
+    "pass": 263,
+    "fail": 0,
+    "passRate": 1,
+    "collisions": [],
+    "failures": [],
+    "diagnostics": {
+      "version": "APEX_20.32.0_RISK_GOVERNANCE",
+      "display": "20.32.0",
+      "engine": "APEX_20.30.0_FORMULA_ENGINE",
+      "registryHash": 685012856,
+      "disabled": {},
+      "slowestSuite": {
+        "id": "risk-governance",
+        "name": "Risk Governance & Nested Prequential (RG-01..RG-20)",
+        "layer": "governance",
+        "status": "PASS",
+        "total": 20,
+        "pass": 20,
+        "fail": 0,
+        "ms": 8870.3
+      }
+    }
+  }
+}
